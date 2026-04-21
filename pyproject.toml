@@ -30,7 +30,7 @@ dependencies = [
     "certifi==2026.1.4",
     "dnspython==2.8.0",
     "fastapi==0.128.0",
-    "lxml==6.0.2",
+    "lxml==6.1.0",
     "netaddr==1.3.0",
     "playwright==1.57.0",
     "PyYAML==6.0.3",
